@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📦 API de Produtos (Next.js App Router)
 
-## Getting Started
+Projeto de estudo com **Next.js 15 (App Router)**, implementando uma API REST **simples** de produtos, sem persistência de dados (mocks fixos em memória).
 
-First, run the development server:
+---
+
+## 🚀 Tecnologias
+
+- [Next.js 15](https://nextjs.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+
+---
+
+## 📂 Estrutura
+
+app/
+└─ api/
+└─ products/
+├─ route.ts # GET (listar) e POST (criar)
+└─ [id]/
+└─ route.ts # GET (detalhar), PATCH (atualizar), DELETE (remover)
+
+yaml
+Copiar código
+
+---
+
+## ⚙️ Como rodar o projeto
+
+1. Instale as dependências:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
+# ou npm install / yarn install
+Rode o servidor de desenvolvimento:
+
+bash
+Copiar código
 pnpm dev
-# or
-bun dev
-```
+Acesse no navegador ou no Insomnia:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+bash
+Copiar código
+http://localhost:3000/api/products
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+📡 Endpoints disponíveis
+🔹 Listar produtos
+GET /api/products
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🔹 Criar produto
+POST /api/products
 
-## Learn More
+🔹 Buscar por ID
+GET /api/products/:id
 
-To learn more about Next.js, take a look at the following resources:
+🔹 Atualizar produto
+UPDATE /api/products/:id
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+🔹 Remover produto
+DELETE /api/products/:id
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### OBS: 
 
-## Deploy on Vercel
+ - Cada requisição GET sempre retorna os mesmos mocks.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- O POST, PATCH e DELETE apenas simulam as operações, retornando a resposta como se fosse real.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🎯 Objetivo
+Esse projeto é apenas para treinar APIs no Next.js e testar requisições no Insomnia ou Postman.
+Pode ser evoluído depois para usar persistência em memória ou banco de dados real.
