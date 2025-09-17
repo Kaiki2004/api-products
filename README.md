@@ -1,6 +1,6 @@
 # 📦 API de Produtos (Next.js App Router)
 
-Projeto de estudo com **Next.js 15 (App Router)**, implementando uma API REST **simples** de produtos, sem persistência de dados (mocks fixos em memória).
+Projeto de estudo com **Next.js 15**, implementando uma API REST **simples** de produtos, sem persistência de dados (mocks fixos em memória).
 
 ---
 
@@ -18,7 +18,7 @@ app/
 └─ products/
 ├─ route.ts # GET (listar) e POST (criar)
 └─ [id]/
-└─ route.ts # GET (detalhar), PATCH (atualizar), DELETE (remover)
+└─ route.ts # GET (detalhar), UPDATE (atualizar), DELETE (remover)
 
 yaml
 Copiar código
@@ -63,7 +63,7 @@ DELETE /api/products/:id
 
  - Cada requisição GET sempre retorna os mesmos mocks.
 
-- O POST, PATCH e DELETE apenas simulam as operações, retornando a resposta como se fosse real.
+- O POST, UPDATE e DELETE apenas simulam as operações, retornando a resposta como se fosse real.
 
 🎯 Objetivo
 Esse projeto é apenas para treinar APIs no Next.js e testar requisições no Insomnia ou Postman.
